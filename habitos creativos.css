@@ -1,0 +1,90 @@
+body {
+  background-color: #f5ecef;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor principal */
+.encuesta-container {
+  background: #fff;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #c98a9b;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Inputs, select, textarea */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+/* Radios y checkboxes */
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 5px;
+}
+
+/* Opciones */
+.opciones {
+  margin-top: 5px;
+}
+
+/* Focus */
+input:focus, select:focus, textarea:focus {
+  border-color: #c98a9b;
+  outline: none;
+  box-shadow: 0 0 5px rgba(201, 138, 155, 0.5);
+}
+
+/* Botón */
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #e3a5b3;
+  border: none;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover botón */
+button:hover {
+  background-color: #d48c9c;
+}
+
+/* Link inicio */
+a {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  color: #c98a9b;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
